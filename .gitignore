@@ -1,0 +1,22 @@
+# Unduhan (mudah diunduh ulang, dan berukuran besar)
+*.zip
+*_download/
+ncbi_dataset/
+*.fna
+
+# File Prokka berukuran besar yang tidak perlu disimpan di GitHub
+*.gbk
+*.sqn
+*.fsa
+*.tbl
+*.err
+
+# File indeks buatan seqkit
+*.fai
+
+# Hasil lengkap Prokka tim pengajar untuk data contoh Minggu 3
+week3/prep/
+
+# File sistem
+.DS_Store
+__pycache__/
